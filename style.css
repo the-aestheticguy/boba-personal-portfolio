@@ -1,0 +1,50 @@
+body {
+    background-color: #acd2d7;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    width: 350px;
+    background-color: rgb(222, 182, 182);
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ccc;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boba-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    justify-content: center;
+}
+
+.about {
+    font-size: 14px;
+    color: #424242;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #eee;
+    margin: 5px 0;
+    padding: 6px;
+    border-radius: 4px;
+}
